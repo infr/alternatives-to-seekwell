@@ -1,39 +1,45 @@
 # Alternatives to SeekWell
 
-SeekWell is reaching end of life. Acquired by ThoughtSpot in 2021, it is scheduled
-to **shut down on July 31, 2026**. After that date, scheduled queries stop running,
-alerts stop, the product becomes inaccessible, and remaining data is deleted within
-30 days. Export your queries and schedules before then.
+**SeekWell is gone.** ThoughtSpot, which bought it in 2021, shut it down on
+July 31, 2026. Scheduled queries and alerts stopped, the app no longer loads, and
+ThoughtSpot said remaining customer data would be deleted within 30 days.
 
-SeekWell was built around one job: run SQL and sync the results to the apps teams
-live in (Google Sheets, Excel, Slack, Salesforce) on a schedule. This is a short,
-practical list of alternatives for that workflow.
+SeekWell did one job well: run SQL on a schedule and send the results to the apps a
+team already uses, such as Google Sheets and Slack. This list is for that workflow.
 
-## Quick comparison
+## Best SeekWell alternatives
 
-| Tool | Best for | Scheduled query to Google Sheets | Starting price |
-|------|----------|----------------------------------|----------------|
-| [SaturnSQL](https://saturnsql.com/use-cases/seekwell-alternatives) | SeekWell's core job (scheduled SQL to Sheets) at a low price | Yes, built in | Free / €19 per user/mo |
-| Query Streams | Live SQL in Excel and Google Sheets | Yes | from $25/mo |
-| Coefficient | Google Sheets add-on for SQL and SaaS data | Yes | Free / from $49 per user/mo |
-| Actiondesk | Spreadsheet-style analysis over databases | Yes | from $150/mo |
-| Census / Hightouch | Reverse ETL to many destinations | Via warehouse | from $350-$450/mo |
-| ThoughtSpot Sync | Official path (requires a ThoughtSpot license) | Yes | Contact sales |
+**[SaturnSQL](https://saturnsql.com/use-cases/seekwell-alternatives) is the closest
+replacement if you sent SQL results to Google Sheets or Slack.** You write the query
+in the browser, share it with your team and put it on a schedule, for €19 per user
+per month.
 
-(Pricing is indicative. Check each vendor's site for current numbers.)
+| Tool | Best for | Scheduled SQL to Google Sheets | Price |
+|------|----------|--------------------------------|-------|
+| **[SaturnSQL](https://saturnsql.com/use-cases/seekwell-alternatives)** | **Shared SQL with scheduled delivery to Sheets and Slack** | **Yes, down to the minute** | **€19 per user/mo, 14-day trial. Small free plan** |
+| Query Streams | Live SQL inside Excel and Google Sheets | Yes, from every 5 minutes | Free, paid from $15/mo, limited by monthly data volume |
+| Coefficient | A spreadsheet add-on for SQL and SaaS data | Yes, daily on Starter | Free with manual refreshes, Starter $49/mo, Pro $99 per user/mo |
+| Hightouch | Sending warehouse data to business apps | Yes, as a sync | Free for 2 active syncs, then by quote |
+| ThoughtSpot Sync | Existing ThoughtSpot customers | Yes | By quote, part of ThoughtSpot |
 
-## Migrating from SeekWell
+Prices checked on December 29, 2026. Check each vendor's site before you buy.
 
-If you used SeekWell mainly to schedule SQL to Google Sheets, the closest low-cost
-like-for-like is [SaturnSQL](https://saturnsql.com):
+## Why SaturnSQL fits SeekWell teams
 
-- Browser-based SQL editor with a shared query library
-- Schedule queries (hourly, daily, weekly, minute-level cron) and deliver results to Google Sheets automatically
-- Connects to PostgreSQL, MySQL/MariaDB, SQL Server, Redshift, and DynamoDB
-- Free plan, paid from €19 per user/month
+- **Google Sheets and Slack:** scheduled results land where the team already works.
+- **A real SQL editor:** write, save and share queries in the browser, not in a spreadsheet sidebar.
+- **Dashboards and charts:** built from the same queries.
+- **AI access with rules:** Claude, ChatGPT and Cursor can query your databases through a hosted MCP server, and you decide what they may read.
+- **Databases:** PostgreSQL, MySQL, MariaDB, SQL Server, Oracle, Redshift, ClickHouse, BigQuery and DynamoDB.
 
-Guides:
+## When to pick something else
 
-- Step-by-step migration: https://saturnsql.com/help/migrate-from-seekwell
-- Full alternatives comparison: https://saturnsql.com/use-cases/seekwell-alternatives
-- SeekWell shutdown details: https://saturnsql.com/help/seekwell-shutdown
+- **You write back to Salesforce or HubSpot:** Hightouch or ThoughtSpot Sync. SaturnSQL sends to Google Sheets and Slack only.
+- **You want to stay inside Excel:** Query Streams.
+- **You need Snowflake:** Hightouch or Coefficient. SaturnSQL has it only on the Enterprise plan.
+
+## Guides
+
+- [Migrate from SeekWell, step by step](https://saturnsql.com/help/migrate-from-seekwell)
+- [Full comparison of SeekWell alternatives](https://saturnsql.com/use-cases/seekwell-alternatives)
+- [What happened to SeekWell](https://saturnsql.com/help/seekwell-shutdown)
